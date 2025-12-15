@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Start Framework - Tailwind CSS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#1abc9c', // Teal/Green
+                        'secondary-dark': '#2c3e50', // Dark Blue/Gray
+                        'accent-gray': '#3a546d', // Medium Gray
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-gray-800">
+
+    <nav class="bg-secondary-dark text-white p-4 sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center px-4">
+            <a href="#" class="text-2xl font-bold tracking-wide uppercase">Start Framework</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#portfolio" class="text-sm font-semibold hover:text-primary transition duration-300 uppercase">Portfolio</a>
+                <a href="#about" class="text-sm font-semibold hover:text-primary transition duration-300 uppercase">About</a>
+                <a href="#contact" class="text-sm font-semibold hover:text-primary transition duration-300 uppercase">Contact</a>
+            </div>
+            <button class="md:hidden text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </nav>
+
+    <header class="bg-primary text-white py-24 text-center">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-center mb-8">
+                <svg class="w-40 h-40 text-white" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+            </div>
+            
+            <h1 class="text-5xl font-bold mb-4 uppercase">Start Framework</h1>
+            
+            <div class="flex items-center justify-center space-x-4 mb-8">
+                <div class="w-20 h-1 bg-white rounded-full"></div>
+                <svg class="w-6 h-6 fill-current text-white" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <div class="w-20 h-1 bg-white rounded-full"></div>
+            </div>
+
+            <p class="text-xl font-light">Web Developer - Graphic Artist - User Interface Designer</p>
+        </div>
+    </header>
+
+    <section id="portfolio" class="py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-secondary-dark uppercase mb-4">Portfolio</h2>
+            
+            <div class="flex items-center justify-center space-x-4 mb-12">
+                <div class="w-20 h-1 bg-secondary-dark rounded-full"></div>
+                <svg class="w-6 h-6 fill-current text-secondary-dark" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <div class="w-20 h-1 bg-secondary-dark rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="relative overflow-hidden rounded-lg shadow-xl group cursor-pointer">
+                    <img class="w-full h-auto transform transition duration-500 group-hover:scale-105" 
+                         src="./assets/imgs/poert1.png" 
+                         alt="Portfolio Image 1">
+                    <div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-90 flex items-center justify-center transition duration-300">
+                        <svg class="w-16 h-16 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                </div>
+
+                <div class="relative overflow-hidden rounded-lg shadow-xl group cursor-pointer">
+                    <img class="w-full h-auto transform transition duration-500 group-hover:scale-105" 
+                         src="./assets/imgs/port2.png" 
+                         alt="Portfolio Image 2">
+                    <div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-90 flex items-center justify-center transition duration-300">
+                        <svg class="w-16 h-16 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                </div>
+                
+                <div class="relative overflow-hidden rounded-lg shadow-xl group cursor-pointer">
+                    <img class="w-full h-auto transform transition duration-500 group-hover:scale-105" 
+                         src="./assets/imgs/port3.png" 
+                         alt="Portfolio Image 3">
+                    <div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-90 flex items-center justify-center transition duration-300">
+                        <svg class="w-16 h-16 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                </div>
+
+                <div class="relative overflow-hidden rounded-lg shadow-xl group cursor-pointer">
+                    <img class="w-full h-auto transform transition duration-500 group-hover:scale-105" 
+                         src="./assets/imgs/poert1.png" 
+                         alt="Portfolio Image 4">
+                    <div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-90 flex items-center justify-center transition duration-300">
+                        <svg class="w-16 h-16 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                </div>
+
+                <div class="relative overflow-hidden rounded-lg shadow-xl group cursor-pointer">
+                    <img class="w-full h-auto transform transition duration-500 group-hover:scale-105" 
+                         src="./assets/imgs/port2.png" 
+                         alt="Portfolio Image 5">
+                    <div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-90 flex items-center justify-center transition duration-300">
+                        <svg class="w-16 h-16 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                </div>
+
+                <div class="relative overflow-hidden rounded-lg shadow-xl group cursor-pointer">
+                    <img class="w-full h-auto transform transition duration-500 group-hover:scale-105" 
+                         src="./assets/imgs/port3.png" 
+                         alt="Portfolio Image 6">
+                    <div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-90 flex items-center justify-center transition duration-300">
+                        <svg class="w-16 h-16 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="bg-primary text-white py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center uppercase mb-4">About</h2>
+            
+            <div class="flex items-center justify-center space-x-4 mb-12">
+                <div class="w-20 h-1 bg-white rounded-full"></div>
+                <svg class="w-6 h-6 fill-current text-white" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <div class="w-20 h-1 bg-white rounded-full"></div>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-8 max-w-4xl mx-auto text-lg leading-relaxed">
+                <div class="md:w-1/2">
+                    <p>Start Framework is a free, open-source framework created by Route group, built on Bootstrap 5 and designed primarily for personal or small business projects. The template design is ready to use and suitable for all purposes.</p>
+                </div>
+                <div class="md:w-1/2">
+                    <p>Whether you're looking for a template to showcase your work or create a personal page, this framework provides everything you need in one package. All elements are responsive and look great on any screen size.</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="inline-block border border-white text-white py-3 px-6 rounded-lg font-semibold hover:bg-white hover:text-primary transition duration-300">
+                    <svg class="w-5 h-5 inline-block mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                    Download Template
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-secondary-dark uppercase mb-4">Contact Me</h2>
+            
+            <div class="flex items-center justify-center space-x-4 mb-12">
+                <div class="w-20 h-1 bg-secondary-dark rounded-full"></div>
+                <svg class="w-6 h-6 fill-current text-secondary-dark" viewBox="0 0 24 24" xmlns="http://www.w3.org/24/2000/svg"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <div class="w-20 h-1 bg-secondary-dark rounded-full"></div>
+            </div>
+
+            <div class="max-w-lg mx-auto">
+                <form class="space-y-6">
+                    <div>
+                        <input type="text" id="name" placeholder="Name" required 
+                               class="w-full p-4 border-b-2 border-gray-300 focus:border-primary focus:ring-0 outline-none transition duration-300">
+                    </div>
+                    <div>
+                        <input type="email" id="email" placeholder="Email Address" required 
+                               class="w-full p-4 border-b-2 border-gray-300 focus:border-primary focus:ring-0 outline-none transition duration-300">
+                    </div>
+                    <div>
+                        <input type="tel" id="phone" placeholder="Phone Number" required 
+                               class="w-full p-4 border-b-2 border-gray-300 focus:border-primary focus:ring-0 outline-none transition duration-300">
+                    </div>
+                    <div>
+                        <textarea id="message" rows="5" placeholder="Message" required 
+                                  class="w-full p-4 border-b-2 border-gray-300 focus:border-primary focus:ring-0 outline-none transition duration-300"></textarea>
+                    </div>
+                    <div class="text-left">
+                        <button type="submit" class="bg-primary text-white py-3 px-6 rounded-lg font-semibold hover:bg-opacity-90 transition duration-300">
+                            Send
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-white">
+        <div class="bg-accent-gray py-16">
+            <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-center px-4">
+                <div>
+                    <h4 class="text-xl font-bold mb-4 uppercase">Location</h4>
+                    <p class="text-lg">New Cairo, Egypt</p>
+                    <p class="text-lg">2215 John Daniel Drive</p>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4 uppercase">Around the Web</h4>
+                    <div class="flex justify-center space-x-4">
+                        <a href="#" class="w-10 h-10 border border-white rounded-full flex items-center justify-center hover:bg-primary transition duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.851.07 3.252.148 4.67 1.488 4.846 4.846.058 1.267.07 1.647.07 4.851s-.012 3.584-.07 4.851c-.176 3.358-1.594 4.698-4.846 4.846-1.267.058-1.647.07-4.851.07s-3.584-.012-4.851-.07c-3.252-.148-4.67-1.488-4.846-4.846-.058-1.267-.07-1.647-.07-4.851s.012-3.584.07-4.851c.176-3.358 1.594-4.698 4.846-4.846 1.267-.058 1.647-.07 4.851-.07zm0-2.163c-3.268 0-3.692.012-4.969.071-4.736.225-7.04 2.503-7.266 7.266-.059 1.277-.071 1.7-.071 4.969s.012 3.692.071 4.969c.225 4.736 2.503 7.04 7.266 7.266 1.277.059 1.7.071 4.969.071s3.692-.012 4.969-.071c4.736-.225 7.04-2.503 7.266-7.266.059-1.277.071-1.7.071-4.969s-.012-3.692-.071-4.969c-.225-4.736-2.503-7.04-7.266-7.266-1.277-.059-1.7-.071-4.969-.071zM12 9a3 3 0 100 6 3 3 0 000-6zm0-2a5 5 0 110 10 5 5 0 010-10z"/></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 border border-white rounded-full flex items-center justify-center hover:bg-primary transition duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.366-4-3.218-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 border border-white rounded-full flex items-center justify-center hover:bg-primary transition duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4 uppercase">About Framework</h4>
+                    <p class="text-lg">This is a free to use, open-source framework styled with Tailwind CSS.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-secondary-dark py-6 text-center">
+            <p class="text-sm">Copyright &copy; Your Website 2024</p>
+        </div>
+    </footer>
+
+</body>
+</html>
